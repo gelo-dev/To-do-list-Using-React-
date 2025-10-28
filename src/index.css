@@ -1,0 +1,114 @@
+/* 🌟 General Styles */
+.to-do-list {
+  font-family: 'Poppins', Arial, sans-serif;
+  text-align: center;
+  margin: 80px auto;
+  max-width: 600px;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  font-size: 3rem;
+  margin-bottom: 25px;
+  color: hsl(220, 15%, 20%);
+  letter-spacing: 1px;
+}
+
+/* ✏️ Input Styles */
+input[type="text"] {
+  font-size: 1.2rem;
+  padding: 10px 15px;
+  width: 70%;
+  border: 2px solid hsl(0, 0%, 85%);
+  border-radius: 8px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+input[type="text"]:focus {
+  border-color: hsl(220, 80%, 60%);
+  box-shadow: 0 0 5px hsla(220, 80%, 60%, 0.4);
+}
+
+/* 🧭 Buttons */
+button {
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 10px 18px;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+}
+
+/* 🎯 Button Colors */
+.add-button {
+  background-color: hsl(125, 54%, 41%);
+}
+.add-button:hover {
+  background-color: hsl(125, 63%, 50%);
+}
+
+.delete-button {
+  background-color: hsl(4, 77%, 57%);
+}
+.delete-button:hover {
+  background-color: hsl(4, 85%, 65%);
+}
+
+.move-button {
+  background-color: hsl(249, 69%, 59%);
+}
+.move-button:hover {
+  background-color: hsl(249, 80%, 67%);
+}
+
+/* 🗂️ Task List */
+ol {
+  padding: 0;
+  margin-top: 30px;
+  list-style: none;
+}
+
+li {
+  font-size: 1.2rem;
+  font-weight: 500;
+  padding: 15px 20px;
+  background-color: hsl(0, 0%, 98%);
+  margin-bottom: 12px;
+  border: 2px solid hsl(0, 0%, 90%);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.05);
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+li:hover {
+  background-color: hsl(0, 0%, 96%);
+  transform: translateY(-2px);
+}
+
+.text {
+  flex: 1;
+  text-align: left;
+  color: hsl(220, 10%, 20%);
+}
+
+/* 🎛️ Button spacing in list */
+.delete-button,
+.move-button {
+  padding: 8px 12px;
+  font-size: 0.9rem;
+  margin-left: 8px;
+  border-radius: 6px;
+}
