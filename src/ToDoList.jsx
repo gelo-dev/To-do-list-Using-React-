@@ -2,7 +2,7 @@ import React,  { useState } from 'react'
 
 
 function ToDoList(){
-    const [ task ,  setTasks ]  = useState(["Eat Breakfast" , "Take Walk" , "Study"])
+    const [ task ,  setTasks ]  = useState([])
     const [newTask , setNewTasks ] = useState("");
 
     function handleInputChange(event){
